@@ -1,0 +1,228 @@
+<!-- 網頁裡的東西都寫在這裡,但是只是把東西丟進來而已沒有排版(有家具但沒裝潢整理過的房子) -->
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <title>王祺媛個人網站</title>
+  </head>
+  <body>
+    <div class="container">
+      <nav id="header">
+        <div class="nav-logo">
+          <p class="nav-name">Portfolio</p>
+        </div>
+        <div class="nav-menu" id="myNavMenu">
+          <ul class="nav_menu_list">
+            <li class="nav_list">
+              <a href="#home" class="nav-link active-link">首頁</a>
+            </li>
+            <li class="nav_list">
+              <a href="#about" class="nav-link">關於我</a>
+            </li>
+            <li class="nav_list">
+              <a href="#skills" class="nav-link">技術</a>
+            </li>
+            <li class="nav_list">
+              <a href="#contact" class="nav-link">作品集</a>
+            </li>
+          </ul>
+        </div>
+        <div class="nav-button">
+          <button class="btn">
+            下載履歷 <i class="fa-regular fa-file-pdf"></i>
+          </button>
+        </div>
+      </nav>
+
+      <main class="wrapper">
+        <section class="featured-box" id="home">
+          <div class="featured-text">
+            <div class="featured-text-card">
+              <span>王祺媛(Grace)</span>
+            </div>
+            <div class="featured-name">
+              <p>我是銘傳大學資管系大一生</p>
+            </div>
+            <div class="featured-text-info">
+              <p>資管一甲 15131481</p>
+            </div>
+            <div class="featured-text-btn">
+              <button class="btn blue-btn">Hire Me</button>
+              <button class="btn">
+                下載履歷 <i class="fa-regular fa-file-pdf"></i>
+              </button>
+            </div>
+            <div class="social_icons">
+              <div class="icon"><i class="fa-brands fa-instagram"></i></div>
+              <div class="icon"><i class="fa-brands fa-linkedin"></i></div>
+              <div class="icon"><i class="fa-brands fa-facebook"></i></div>
+              <div class="icon"><i class="fa-brands fa-github"></i></div>
+            </div>
+          </div>
+          <div class="featured-image">
+            <div class="image">
+              <img src="./assets/images/pic.jpg" alt="個人照片（之後再放圖）" />
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="about">
+          <div class="top-header">
+            <h1>關於我</h1>
+            <span>個人簡介與求學經歷</span>
+          </div>
+          <div class="row">
+            <div class="col">
+              <div class="about-info">
+                <h3>自我介紹</h3>
+                <p>
+                  我精通 HTML、CSS 和 JavaScript
+                  以及其他先進的框架和庫，這使我能夠實現互動功能。此外，我還有使用內容管理系統（CMS）如
+                  WordPress 的經驗。
+                </p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="education">
+                <h3>教育程度</h3>
+                <div class="resume-item">
+                  <span class="edu-school">銘傳大學 資訊管理系 學士</span>
+                  <span class="edu-date">2026/9 ~ 至今</span>
+                </div>
+                <div class="resume-item">
+                  <span class="edu-school">泰山高級中學</span>
+                  <span class="edu-date">2023/9 ~ 2026/6</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="skills">
+          <div class="top-header">
+            <h1>技術</h1>
+            <span>目前學習與掌握的技能</span>
+          </div>
+          <div class="skills-container">
+            <div class="skill-item">
+              <div class="skill">
+                <span>Git</span>
+                <span>60%</span>
+              </div>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" style="width: 60%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill">
+                <span>HTML</span>
+                <span>100%</span>
+              </div>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" style="width: 100%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill">
+                <span>JavaScript</span>
+                <span>50%</span>
+              </div>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" style="width: 50%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill">
+                <span>CSS</span>
+                <span>80%</span>
+              </div>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" style="width: 80%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill">
+                <span>Java</span>
+                <span>60%</span>
+              </div>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" style="width: 60%"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="contact">
+          <div class="top-header">
+            <h1>作品集</h1>
+            <span>歷年作業與作品展示</span>
+          </div>
+          <div class="grid">
+            <div class="item">
+              <h4>作品 1</h4>
+              <strong>作品簡短說明文字</strong>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="item">
+              <h4>作品 2</h4>
+              <strong>作品簡短說明文字</strong>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="item">
+              <h4>作品 3</h4>
+              <strong>作品簡短說明文字</strong>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="item">
+              <h4>作品 4</h4>
+              <strong>作品簡短說明文字</strong>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="item">
+              <h4>作品 5</h4>
+              <strong>作品簡短說明文字</strong>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="item">
+              <h4>作品 6</h4>
+              <strong>作品簡短說明文字</strong>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div class="middle-footer">
+          <ul class="footer-menu">
+            <li class="footer_menu_list"><a href="#home">首頁</a></li>
+            <li class="footer_menu_list"><a href="#about">關於我</a></li>
+            <li class="footer_menu_list"><a href="#skills">技術</a></li>
+            <li class="footer_menu_list"><a href="#contact">作品集</a></li>
+          </ul>
+        </div>
+        <div class="footer-social-icons">
+          <div class="icon"><i class="fa-brands fa-instagram"></i></div>
+          <div class="icon"><i class="fa-brands fa-linkedin"></i></div>
+          <div class="icon"><i class="fa-brands fa-facebook"></i></div>
+          <div class="icon"><i class="fa-brands fa-github"></i></div>
+        </div>
+        <div class="bottom-footer">
+          <p>Copyright &copy; 2026 王祺媛</p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

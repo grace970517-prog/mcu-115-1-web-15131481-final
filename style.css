@@ -1,0 +1,619 @@
+/* 背景要什麼顏色、文字要多大、照片要裁成圓形還是方形、自我介紹要放左邊還是右邊，全部歸它管（負責裝潢整理） */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap");
+
+:root {
+  --body-color: #fafafa;
+  --color-white: #ffffff;
+  --text-color-second: #444444;
+  --text-color-third: #1e9fab;
+  --first-color: #6e57e0;
+  --first-color-hover: #285bd4;
+  --second-color: #00c9ff;
+  --first-shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--body-color);
+  color: var(--text-color-second);
+}
+
+.container {
+  width: 100%;
+  position: relative;
+}
+
+/* 按鈕 */
+.btn {
+  font-weight: 500;
+  padding: 12px 20px;
+  background: #efefef;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.btn > i {
+  margin-left: 10px;
+}
+
+.btn:hover {
+  background-color: #00c9ff !important;
+  color: #ffffff !important;
+}
+
+/* 導覽列 */
+header,
+nav,
+.nav,
+#header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 90px;
+  line-height: 90px;
+  background-color: #ffffff !important;
+  box-shadow: none !important;
+  padding-inline: 9vw;
+  transition:
+    box-shadow 0.3s ease,
+    0.3s;
+  z-index: 999 !important;
+}
+
+header.scrolled,
+nav.scrolled,
+.nav.scrolled,
+#header.scrolled {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06) !important;
+}
+
+.nav-logo .nav-name {
+  font-size: 30px;
+  font-weight: 600;
+  color: #1e9fab !important;
+}
+
+.nav_menu_list {
+  display: flex;
+  list-style: none;
+}
+
+.nav_list {
+  position: relative;
+}
+
+.nav-link {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
+  color: var(--text-color-second);
+  font-weight: 500;
+  padding-inline: 15px;
+  margin-inline: 20px;
+}
+
+.active-link {
+  color: #6e57e0 !important;
+}
+
+.active-link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 22px;
+  transform: translate(-50%, -50%);
+  width: 6px;
+  height: 6px;
+  background-color: #6e57e0;
+  border-radius: 50%;
+}
+
+/* 主容器與首頁 */
+.wrapper {
+  padding-inline: 10vw;
+}
+
+.featured-box {
+  position: relative;
+  display: flex;
+  height: 100vh;
+  min-height: 700px;
+}
+
+.featured-text {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  min-height: 80vh;
+  flex-direction: column;
+  width: 50%;
+  padding-left: 20px;
+}
+
+.featured-text-card span {
+  background: #c0a631;
+  color: var(--color-white);
+  padding: 4px 10px;
+  font-size: 14px;
+  border-radius: 5px;
+}
+
+.featured-name {
+  font-size: 40px;
+  font-weight: 600;
+  color: var(--text-color-second);
+  margin-block: 20px;
+}
+
+.featured-text-info {
+  font-size: 15px;
+  margin-bottom: 30px;
+  color: #777;
+}
+
+.featured-text-btn {
+  display: flex;
+  gap: 20px;
+}
+
+.featured-text-btn > .blue-btn {
+  background-color: #6e57e0 !important;
+  color: #ffffff !important;
+}
+
+.featured-text-btn > .blue-btn:hover {
+  background-color: #285bd4 !important;
+}
+
+.social_icons {
+  display: flex;
+  margin-top: 3em;
+  gap: 30px;
+}
+
+.icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  box-shadow: 0px 2px 5px 0px rgba(0, 0, 0, 0.25);
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.icon:hover,
+.icon:hover i {
+  color: #6e57e0 !important;
+}
+
+.featured-image {
+  display: flex;
+  justify-content: right;
+  align-content: center;
+  min-height: 80vh;
+  width: 50%;
+}
+
+.image {
+  margin: auto 0;
+  width: 380px;
+  height: 380px;
+  border-radius: 55% 45% 55% 45%;
+  overflow: hidden;
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image img {
+  width: 380px;
+  height: 380px;
+  object-fit: cover;
+}
+
+/* 區塊與關於我 */
+section[id],
+.section {
+  scroll-margin-top: 85px;
+  padding-block: 5em;
+}
+
+.top-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.top-header h1 {
+  font-weight: 600;
+  color: var(--text-color-second);
+  margin-bottom: 10px;
+}
+
+.top-header span {
+  color: #999;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  width: 100%;
+  gap: 50px;
+}
+
+.col {
+  display: flex;
+  width: 50%;
+}
+
+.about-info {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 280px;
+  padding: 36px 40px;
+  background-color: #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border-radius: 20px;
+}
+
+.about-info h3 {
+  width: 100%;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.about-info p {
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.75;
+  color: #777777;
+}
+
+/* 教育程度：圓點貼著學校，學校與時間分開且時間左邊對齊 */
+.education {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  min-height: 280px;
+  padding: 36px 20px;
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.education h3 {
+  width: 100%;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.education .resume-item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  padding: 14px 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-color-second);
+}
+
+.education .resume-item::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #6e57e0;
+  flex-shrink: 0;
+}
+
+.edu-school {
+  display: inline-block;
+  width: 210px;
+  flex-shrink: 0;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.edu-date {
+  display: inline-block;
+  flex-shrink: 0;
+  text-align: left;
+  white-space: nowrap;
+}
+
+/* 技術進度條 */
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px 50px;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+}
+
+.skill-item .skill {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.progress-bar-wrap {
+  width: 100%;
+  height: 10px;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background-color: #6e57e0 !important;
+  border-radius: 0;
+}
+
+/* 作品集 */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.grid .item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 220px;
+  background-color: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 20px;
+  box-shadow: none;
+  transition: all 0.3s ease;
+  text-align: center;
+  padding: 20px;
+  cursor: pointer;
+}
+
+.grid .item:hover {
+  border: 2px solid #285bd4 !important;
+  box-shadow: 0 8px 20px rgba(40, 91, 212, 0.12);
+  transform: translateY(-5px);
+}
+
+.grid .item:hover h4,
+.grid .item:hover strong,
+.grid .item:hover i {
+  color: #285bd4 !important;
+}
+
+.grid .item h4 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.grid .item strong {
+  font-weight: 400;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* 頁尾 */
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  row-gap: 30px;
+  background: #f8f8f8;
+  padding-block: 40px 60px;
+}
+
+.footer-menu {
+  display: flex;
+  list-style: none;
+}
+
+.footer_menu_list a {
+  text-decoration: none;
+  color: var(--text-color-second);
+  font-weight: 500;
+  margin-inline: 20px;
+}
+
+.footer-social-icons {
+  display: flex;
+  gap: 30px;
+}
+
+.bottom-footer {
+  font-size: 14px;
+}
+
+/* 平板／窄螢幕（900px 以下） */
+@media only screen and (max-width: 900px) {
+  .featured-box {
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+    padding-top: 100px;
+  }
+
+  .featured-text,
+  .featured-image {
+    width: 100%;
+    justify-content: center;
+    min-height: auto;
+  }
+
+  .image,
+  .image img {
+    width: 250px;
+    height: 250px;
+    margin-top: 30px;
+  }
+
+  .row {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .col {
+    width: 100%;
+  }
+
+  .skills-container {
+    grid-template-columns: 1fr;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 手機／窄螢幕（768px 以下） */
+@media screen and (max-width: 768px) {
+  nav {
+    height: 76px !important;
+    padding-inline: 20px !important;
+  }
+
+  .nav-menu,
+  .nav-button {
+    display: none !important;
+  }
+
+  .nav-menu-btn {
+    display: flex !important;
+  }
+
+  .wrapper {
+    padding-inline: 24px;
+  }
+
+  .featured-box {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    padding-top: 96px;
+    gap: 24px;
+    min-height: auto;
+  }
+
+  .featured-text,
+  .featured-image {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .featured-image {
+    display: flex;
+    justify-content: center;
+  }
+
+  .featured-image .image,
+  .featured-image img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-top: 0;
+  }
+
+  .featured-text {
+    align-items: flex-start;
+    text-align: left;
+    padding-top: 0;
+    padding-left: 0;
+  }
+
+  .featured-name {
+    font-size: 32px;
+    line-height: 1.25;
+  }
+
+  .featured-text-info {
+    text-align: left;
+  }
+
+  .featured-text-btn {
+    justify-content: flex-start;
+  }
+
+  .about-info {
+    min-height: 240px;
+    padding: 32px 28px;
+    border-radius: 18px;
+  }
+
+  .education {
+    min-height: auto;
+    padding: 24px 16px;
+    align-items: center;
+  }
+}
+/* 教育程度：讓兩行的圓點、學校、時間（開頭的 2）全部上下垂直切齊 */
+.education {
+  align-items: center !important;
+}
+
+.education .resume-item {
+  width: 370px !important; /* 兩行設成完全一樣的總寬度，置中時左右就不會偏移 */
+  max-width: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 12px !important;
+  padding: 14px 0 !important;
+}
+
+.education .edu-school {
+  width: 215px !important; /* 固定學校欄寬度，讓後面的時間開頭 2 切齊同一條直線 */
+  flex: 0 0 215px !important;
+  text-align: left !important;
+}
+
+.education .edu-date {
+  flex: 1 1 auto !important;
+  text-align: left !important; /* 時間文字本身靠左對齊，兩個 2 就會完全重疊在同一直線上 */
+}
+/* 在 600px～900px 寬度維持雙欄並排，跟第二張一樣 */
+@media screen and (max-width: 900px) and (min-width: 600px) {
+  .skills-container {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 24px 36px !important;
+  }
+}
